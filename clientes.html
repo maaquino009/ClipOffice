@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clientes</title>
+      <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <h1>Clientes</h1>
+    <nav>
+      <ul class="nav-bar">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="empleados.html">Empleados</a></li>
+        <li><a href="clientes.html">Clientes</a></li>
+        <li><a href="compras.html">Compras</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section>
+        <h2>Contactanos</h2>
+        <form id="form-cliente">
+            <input type="text" id="nombre" placeholder="Nombre Completo" required />
+            <input type="email" id="correo" placeholder="Correo Electronico" required/>
+            <textarea  id="mensaje" placeholder="Tu mensaje" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+        <div id="resultado"></div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

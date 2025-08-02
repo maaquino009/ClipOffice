@@ -1,0 +1,116 @@
+/* Fuente y color base */
+body {
+  font-family: Arial, sans-serif; /* Tipografía base */
+  background-color: #f4f4f4; /* Fondo claro */
+  color: #333; /* Texto gris oscuro */
+  margin: 0; /* Eliminar márgenes */
+  padding: 0; /* Eliminar relleno */
+}
+
+/* Encabezado general */
+header {
+  background-color: #003366; /* Azul oscuro */
+  color: white; /* Texto blanco */
+  padding: 20px;
+  text-align: center;
+  animation: fadeInDown 1s ease;
+}
+
+/* Navegación */
+.nav-bar {
+  list-style: none; /* Sin viñetas */
+  display: flex; /* Horizontal */
+  justify-content: center;
+  margin-top: 10px;
+  padding: 0;
+}
+
+.nav-bar li {
+  margin: 0 15px;
+}
+
+.nav-bar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.nav-bar a:hover {
+  color: #ffcc00; /* Amarillo al pasar mouse */
+}
+
+/* Sección productos */
+.productos {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.producto {
+  text-align: center;
+  margin: 15px;
+  transition: transform 0.3s;
+}
+
+.producto:hover {
+  transform: scale(1.1); /* Zoom suave */
+}
+
+/* Tarjetas empleados */
+.tarjeta-empleado {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 10px;
+  width: 200px;
+  margin: 10px auto;
+  text-align: center;
+  background-color: white;
+  transition: box-shadow 0.3s;
+}
+
+.tarjeta-empleado:hover {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Formulario */
+form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  margin: auto;
+}
+
+form input, form textarea, form select {
+  margin: 10px 0;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Botón */
+button {
+  padding: 10px;
+  background-color: #003366;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #0055aa;
+}
+
+/* Animaciones */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
